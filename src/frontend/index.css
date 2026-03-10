@@ -1,0 +1,78 @@
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/assets/fonts/BricolageGrotesque[opsz,wdth,wght].woff2') format('woff2');
+  font-display: swap;
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: 'Sora';
+  src: url('/assets/fonts/Sora[wght].woff2') format('woff2');
+  font-display: swap;
+  font-weight: 100 800;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.12 0.015 252;
+    --foreground: 0.96 0.005 240;
+    --card: 0.15 0.018 252;
+    --card-foreground: 0.96 0.005 240;
+    --popover: 0.14 0.016 252;
+    --popover-foreground: 0.96 0.005 240;
+    --primary: 0.72 0.18 192;
+    --primary-foreground: 0.10 0.02 252;
+    --secondary: 0.18 0.025 252;
+    --secondary-foreground: 0.88 0.01 240;
+    --muted: 0.20 0.02 252;
+    --muted-foreground: 0.60 0.015 240;
+    --accent: 0.72 0.18 192;
+    --accent-foreground: 0.10 0.02 252;
+    --destructive: 0.60 0.22 25;
+    --destructive-foreground: 0.98 0.005 0;
+    --border: 0.22 0.025 252;
+    --input: 0.20 0.025 252;
+    --ring: 0.72 0.18 192;
+    --radius: 0.5rem;
+    --chart-1: 0.72 0.18 192;
+    --chart-2: 0.65 0.16 210;
+    --chart-3: 0.55 0.14 230;
+    --chart-4: 0.80 0.12 170;
+    --chart-5: 0.60 0.20 180;
+    --sidebar: 0.13 0.016 252;
+    --sidebar-foreground: 0.96 0.005 240;
+    --sidebar-primary: 0.72 0.18 192;
+    --sidebar-primary-foreground: 0.10 0.02 252;
+    --sidebar-accent: 0.18 0.025 252;
+    --sidebar-accent-foreground: 0.88 0.01 240;
+    --sidebar-border: 0.22 0.025 252;
+    --sidebar-ring: 0.72 0.18 192;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-body antialiased; }
+  html { scroll-behavior: smooth; }
+}
+
+.glow-teal { box-shadow: 0 0 40px -10px oklch(0.72 0.18 192 / 0.4); }
+.glow-teal-sm { box-shadow: 0 0 20px -5px oklch(0.72 0.18 192 / 0.35); }
+
+.gradient-text {
+  background: linear-gradient(135deg, oklch(0.72 0.18 192), oklch(0.88 0.12 170));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(oklch(0.72 0.18 192 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, oklch(0.72 0.18 192 / 0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
